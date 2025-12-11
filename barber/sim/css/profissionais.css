@@ -1,0 +1,171 @@
+/* PÁGINA DE PROFISSIONAIS */
+
+/* HERO PROFISSIONAIS */
+.professionals-hero {
+  position: relative;
+  min-height: 28vh;
+  background: linear-gradient(to bottom, rgba(5, 5, 12, 0.9), #030309),
+    url("/barber/sim/img/hero-profissionais.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.professionals-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(
+    circle at top,
+    rgba(255, 255, 255, 0.1),
+    transparent 55%
+  );
+  opacity: 0.16;
+}
+
+.professionals-hero-inner {
+  position: relative;
+  padding: 40px 0;
+}
+
+.professionals-hero-content h1 {
+  font-size: 2.5rem;
+  color: #f5f5f5;
+  margin-bottom: 8px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.professionals-hero-content p {
+  font-size: 1rem;
+  color: #c7c7c7;
+}
+
+/* GRID DE PROFISSIONAIS */
+.professionals-grid-section {
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.02),
+    transparent
+  );
+}
+
+.professionals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 26px;
+}
+
+.professional-card {
+  background: radial-gradient(circle at top, #191924 0, #050509 80%);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.95);
+  border: 1px solid rgba(244, 199, 106, 0.15);
+  display: flex;
+  flex-direction: column;
+}
+
+.professional-photo img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  filter: saturate(1.05) contrast(1.05);
+}
+
+.professional-body {
+  padding: 18px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.professional-body h3 {
+  font-size: 1.2rem;
+  margin-bottom: 2px;
+}
+
+.professional-specialty {
+  font-size: 0.95rem;
+  color: #f4c76a;
+}
+
+.professional-experience {
+  font-size: 0.86rem;
+  color: #c0c0c0;
+}
+
+.professional-bio {
+  font-size: 0.9rem;
+  color: #d6d6d6;
+  line-height: 1.7;
+  margin-top: 6px;
+}
+
+.professional-body .btn {
+  margin-top: 10px;
+  align-self: flex-start;
+}
+
+/* NOSSA FILOSOFIA */
+.professionals-philosophy {
+  background: radial-gradient(circle at top, #111119 0, #050509 80%);
+}
+
+.professionals-philosophy-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.professionals-philosophy-inner h2 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.professionals-philosophy-inner p {
+  font-size: 0.98rem;
+  color: #d4d4d4;
+  line-height: 1.8;
+}
+
+/* CTA FINAL PROFISSIONAIS */
+.professionals-final-cta {
+  background: radial-gradient(circle at top, #151521 0, #050509 80%);
+  text-align: center;
+}
+
+.professionals-final-inner h2 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.professionals-final-inner p {
+  font-size: 0.98rem;
+  color: #d9d9d9;
+  margin-bottom: 20px;
+}
+
+/* RESPONSIVO P/ PROFISSIONAIS */
+@media (max-width: 900px) {
+  .professionals-hero {
+    min-height: 26vh;
+  }
+
+  .professionals-hero-content h1 {
+    font-size: 2.1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .professionals-hero-inner {
+    padding: 28px 0;
+  }
+
+  .professionals-hero-content h1 {
+    font-size: 1.9rem;
+  }
+
+  .professionals-hero-content p {
+    font-size: 0.95rem;
+  }
+}

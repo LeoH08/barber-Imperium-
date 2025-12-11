@@ -1,0 +1,203 @@
+/* PÁGINA DE SERVIÇOS */
+
+/* HERO SERVIÇOS */
+.services-hero {
+  position: relative;
+  min-height: 35vh;
+  background: linear-gradient(to bottom, rgba(3, 3, 8, 0.85), #050509),
+    url("/barber/sim/img/hero-servicos.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.services-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(
+    circle at top,
+    rgba(255, 255, 255, 0.1),
+    transparent 55%
+  );
+  opacity: 0.18;
+}
+
+.services-hero-inner {
+  position: relative;
+  padding: 48px 0;
+}
+
+.services-hero-content h1 {
+  font-size: 2.6rem;
+  color: #f5f5f5;
+  margin-bottom: 8px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.services-hero-content p {
+  font-size: 1rem;
+  color: #c7c7c7;
+}
+
+/* GRADE DE SERVIÇOS DETALHADA */
+.services-page-grid {
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.02),
+    transparent
+  );
+}
+
+.services-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 26px;
+}
+
+.service-full-card {
+  background: radial-gradient(circle at top, #171720 0, #050509 80%);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.9);
+  border: 1px solid rgba(244, 199, 106, 0.12);
+  display: flex;
+  flex-direction: column;
+}
+
+.service-full-image img {
+  width: 100%;
+  aspect-ratio: 4 / 3; /* antes 16 / 10, agora um pouco mais alto */
+  object-fit: cover;
+  filter: saturate(1.1) contrast(1.05);
+}
+
+.service-full-body {
+  padding: 16px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.service-full-body h3 {
+  font-size: 1.15rem;
+  margin-bottom: 4px;
+}
+
+.service-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+  font-size: 0.9rem;
+}
+
+.service-meta .duration {
+  color: #c7c7c7;
+}
+
+.service-meta .price {
+  color: #f4c76a;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.service-desc {
+  font-size: 0.92rem;
+  color: #d5d5d5;
+  line-height: 1.6;
+}
+
+.service-full-body .btn {
+  margin-top: 8px;
+  align-self: flex-start;
+}
+
+/* POR QUE ESCOLHER A IMPERIUM */
+.why-imperium {
+  background: radial-gradient(circle at top, #101018 0, #050509 80%);
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 22px;
+}
+
+.why-card {
+  background: radial-gradient(circle at top, #191922 0, #06060b 80%);
+  border-radius: 14px;
+  padding: 18px 18px 20px;
+  border: 1px solid rgba(244, 199, 106, 0.2);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.9);
+}
+
+.why-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid #f4c76a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f4c76a;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.why-card h3 {
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.why-card p {
+  font-size: 0.9rem;
+  color: #d4d4d4;
+  line-height: 1.6;
+}
+
+/* CTA FINAL SERVIÇOS */
+.services-final-cta {
+  background: radial-gradient(circle at top, #14141c 0, #050509 80%);
+  text-align: center;
+}
+
+.services-final-inner h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.services-final-inner p {
+  font-size: 0.98rem;
+  color: #d9d9d9;
+  margin-bottom: 20px;
+}
+
+.services-cards-grid .btn-primary:hover {
+  box-shadow: 0 12px 30px rgba(224, 168, 75, 0.65);
+}
+
+/* RESPONSIVO P/ PÁGINA DE SERVIÇOS */
+@media (max-width: 900px) {
+  .services-hero {
+    min-height: 32vh;
+  }
+
+  .services-hero-content h1 {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .services-hero-inner {
+    padding: 32px 0;
+  }
+
+  .services-hero-content h1 {
+    font-size: 1.9rem;
+  }
+
+  .services-hero-content p {
+    font-size: 0.95rem;
+  }
+}

@@ -1,0 +1,91 @@
+.logo {
+  max-width: 200px;
+  max-height: 200px;
+  border-radius: 50%;
+}
+
+/* Estilo do cabeçalho principal */
+.main-header {
+  background: linear-gradient(135deg, #161824, #10121a);
+  color: #fff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.7);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  border-bottom: 1px solid rgba(244, 199, 106, 0.3);
+  backdrop-filter: blur(6px);
+}
+
+/* Wrapper interno alinhado ao .container global */
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+}
+
+/* Logo */
+.logo img {
+  max-width: 80px;
+  max-height: 80px;
+  border-radius: 50%;
+}
+
+/* Navegação */
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+}
+
+.main-nav li {
+  margin: 0;
+}
+
+.main-nav a {
+  color: #f7f7f7;
+  text-decoration: none;
+  font-weight: 500;
+  font-family: Arial, Helvetica, sans-serif;
+  letter-spacing: 0.06em;
+  position: relative;
+  padding-bottom: 3px;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+}
+
+/* Efeito hover sublinhado */
+.main-nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 0;
+  background: linear-gradient(90deg, #f4c76a, #d89a3a);
+  transition: width 0.2s ease-in-out;
+}
+
+.main-nav a:hover::after {
+  width: 100%;
+}
+
+/* Responsivo simples */
+@media (max-width: 768px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .main-nav ul {
+    flex-wrap: wrap;
+    gap: 10px 18px;
+  }
+
+  .main-nav a {
+    font-size: 0.9rem;
+  }
+}

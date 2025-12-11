@@ -1,0 +1,130 @@
+ /* Estilo específico da página de login */
+
+ body {
+    /* garante fundo neutro se o index.css não definir */
+    background: #0f0f10;
+}
+
+.login-page {
+    min-height: calc(100vh - 80px);
+    /* menos o header/footer */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 16px;
+}
+
+.login-wrapper {
+    max-width: 420px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.login-card {
+    background: #18181c;
+    border-radius: 12px;
+    padding: 32px 28px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.login-card h1 {
+    margin: 0 0 8px;
+    font-size: 1.8rem;
+    color: #ffffff;
+    text-align: center;
+}
+
+.login-subtitle {
+    margin: 0 0 24px;
+    font-size: 0.95rem;
+    color: #aaaaaa;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+    color: #dddddd;
+}
+
+.form-group input[type="email"],
+.form-group input[type="password"] {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #33343a;
+    background: #111115;
+    color: #f5f5f5;
+    font-size: 0.95rem;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.form-group input[type="email"]::placeholder,
+.form-group input[type="password"]::placeholder {
+    color: #666a73;
+}
+
+.form-group input[type="email"]:focus,
+.form-group input[type="password"]:focus {
+    border-color: #e3b35f;
+    box-shadow: 0 0 0 1px rgba(227, 179, 95, 0.5);
+    background: #121219;
+}
+
+.login-actions {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.login-actions .btn-primary {
+    width: 100%;
+    padding: 10px 16px;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.login-footer-text {
+    margin-top: 18px;
+    font-size: 0.9rem;
+    color: #bbbbbb;
+    text-align: center;
+}
+
+.login-footer-text a {
+    color: #e3b35f;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.login-footer-text a:hover {
+    text-decoration: underline;
+}
+
+.alert.alert-error {
+    margin-bottom: 16px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: rgba(220, 38, 38, 0.1);
+    border: 1px solid rgba(248, 113, 113, 0.4);
+    color: #fecaca;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 24px 20px;
+    }
+}

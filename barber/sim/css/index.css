@@ -1,0 +1,599 @@
+/* CSS GLOBAL + HOME (index.php) */
+/* Estilos gerais da página */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial,
+    sans-serif;
+  background-color: #05040b; /* levemente roxo/azulado */
+  color: #f7f7f7;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Layout base */
+main {
+  padding: 20px 0 40px;
+  flex: 1;
+}
+
+/* Container central para organizar tudo */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 24px;
+  margin: 0 auto;
+}
+
+/* Espaçamento padrão entre seções */
+.section {
+  padding: 56px 0;
+}
+
+/* Cabeçalhos de seção */
+.section-header {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.section-header h2 {
+  font-size: 2rem;
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+}
+
+.section-header p {
+  font-size: 0.98rem;
+  color: #c7c7c7;
+}
+
+/* BOTÕES GENÉRICOS */
+.btn {
+  display: inline-block;
+  padding: 10px 24px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.1s,
+    box-shadow 0.2s;
+  border: none;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #f4c76a, #d89a3a);
+  color: #050505;
+  box-shadow: 0 6px 18px rgba(242, 196, 104, 0.5);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #ffd886, #e2a94a);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 26px rgba(242, 196, 104, 0.7);
+}
+
+.btn-secondary,
+.btn-outline {
+  background-color: transparent;
+  border: 1px solid #f4c76a;
+  color: #f4c76a;
+}
+
+.btn-secondary:hover,
+.btn-outline:hover {
+  background: linear-gradient(135deg, #f4c76a, #d89a3a);
+  color: #050505;
+}
+
+.btn-large {
+  padding: 14px 32px;
+  font-size: 1.05rem;
+}
+
+/* BACKGROUND DA HOME (wrapper geral da página) */
+.home-background {
+  position: relative;
+  overflow: hidden;
+}
+
+.home-background::before {
+  content: "";
+  position: absolute; /* antes era fixed */
+  inset: 0;
+  background: radial-gradient(
+    circle at top,
+    #222538 0,
+    #080715 55%,
+    #020208 100%
+  );
+  opacity: 0.9;
+  z-index: -2;
+}
+
+.home-background-overlay {
+  position: absolute; /* antes era fixed */
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(3, 3, 7, 0.5),
+    rgba(2, 2, 4, 0.9)
+  );
+  z-index: -1;
+}
+
+.home-background-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* Opcional: deixar seções da home um pouco mais translúcidas para ver o BG */
+.services,
+.about,
+.testimonials,
+.team-preview,
+.location,
+.hours,
+.final-cta {
+  background: linear-gradient(
+    145deg,
+    rgba(18, 18, 26, 0.96),
+    rgba(10, 10, 18, 0.98)
+  );
+  border-radius: 18px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(244, 199, 106, 0.15);
+}
+
+/* HERO (Home) */
+.hero {
+  padding-top: 32px;
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: center;
+  min-height: 70vh;
+}
+
+.hero-text h1 {
+  font-size: 2.8rem;
+  margin-bottom: 18px;
+  line-height: 1.1;
+  color: #ffffff;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  margin-bottom: 22px;
+  color: #e0e0eb; /* mais claro que antes */
+  max-width: 460px;
+}
+
+.hero-image img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.8);
+}
+
+/* Seções da HOME (serviços destacados, sobre, depoimentos, time, mapa, horário, chamada final) */
+.services {
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.02),
+    transparent
+  );
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+}
+
+.service-card {
+  background: radial-gradient(circle at top, #1f2030 0, #090815 75%);
+  border-radius: 14px;
+  overflow: hidden;
+  padding-bottom: 18px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.85);
+  border: 1px solid rgba(244, 199, 106, 0.22);
+  display: flex;
+  flex-direction: column;
+}
+
+.service-card img {
+  width: 100%;
+  height: 230px; /* antes 190px */
+  object-fit: cover;
+}
+
+.service-card h3 {
+  margin: 14px 16px 4px;
+  font-size: 1.1rem;
+  color: #f9f9ff;
+}
+
+.service-card p {
+  margin: 0 16px 4px;
+  font-size: 0.9rem;
+  color: #d7d7e2;
+}
+
+.service-card .price {
+  color: #f4c76a;
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.service-card .btn {
+  margin: 12px 16px 0;
+  align-self: flex-start;
+}
+
+/* SOBRE (home) */
+.about-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 30px;
+  align-items: center;
+}
+
+.about-text h2 {
+  font-size: 2rem;
+  margin-bottom: 14px;
+}
+
+.about-text p {
+  font-size: 0.98rem;
+  line-height: 1.7;
+  color: #d8d8d8;
+  margin-bottom: 18px;
+}
+
+.about-image img {
+  width: 100%;
+  max-height: 340px;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.75);
+}
+
+/* DEPOIMENTOS (home) */
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.testimonial-card {
+  background: radial-gradient(circle at top, #202132 0, #0c0b16 80%);
+  border-radius: 14px;
+  padding: 16px 18px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.testimonial-card h3 {
+  margin-bottom: 4px;
+  font-size: 1rem;
+}
+
+.testimonial-card .rating {
+  color: #e0a84b;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+}
+
+.testimonial-card p {
+  font-size: 0.9rem;
+  color: #e0e0ec;
+}
+
+/* PROFISSIONAIS (resumo home) */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.team-card {
+  background: radial-gradient(circle at top, #202132 0, #0c0b16 80%);
+  border-radius: 14px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.team-card img {
+  width: 100%;
+  height: 230px; /* ou 210px, ajuste como preferir */
+  object-fit: cover;
+  display: block;
+}
+
+.team-card h3 {
+  margin: 10px 0 4px;
+  font-size: 1.02rem;
+}
+
+.team-card p {
+  font-size: 0.9rem;
+  color: #d1d1d1;
+  padding: 0 12px 12px;
+}
+
+.team-actions {
+  margin-top: 18px;
+  text-align: right;
+}
+
+/* LOCALIZAÇÃO (home) */
+.location-map iframe {
+  width: 100%;
+  height: 260px;
+  border-radius: 12px;
+  border: 1px solid rgba(224, 168, 75, 0.5);
+}
+
+/* HORÁRIOS (home) */
+.hours-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  align-items: stretch;
+  justify-content: center;
+}
+
+.hours-table {
+  background: radial-gradient(circle at top, #222338 0, #0a0914 85%);
+  border-radius: 12px;
+  padding: 16px 20px;
+  max-width: 420px;
+  border: 1px solid rgba(244, 199, 106, 0.2);
+  flex: 1 1 260px;
+}
+
+.hours-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 0.95rem;
+}
+
+.hours-row:last-child {
+  border-bottom: none;
+}
+
+.hours-row.closed span:last-child {
+  color: #e05b5b;
+  font-weight: 600;
+}
+
+/* bloco de destaque ao lado dos horários */
+.hours-highlight {
+  flex: 1 1 260px;
+  background: linear-gradient(
+    135deg,
+    rgba(244, 199, 106, 0.08),
+    rgba(216, 154, 58, 0.18)
+  );
+  border-radius: 12px;
+  padding: 18px 20px;
+  border: 1px solid rgba(244, 199, 106, 0.35);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+}
+
+.hours-today-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #f4c76a;
+}
+
+.hours-today-text {
+  font-size: 0.95rem;
+  color: #e0e0e0;
+  margin-bottom: 4px;
+}
+
+/* CHAMADA FINAL (home) */
+.final-cta-inner {
+  text-align: center;
+}
+
+.final-cta h2 {
+  font-size: 2.1rem;
+  margin-bottom: 10px;
+}
+
+.final-cta p {
+  margin-bottom: 18px;
+  color: #d7d7d7;
+}
+
+/* ===== Footer (global) ===== */
+.site-footer {
+  background-color: #040308;
+  color: #f5f5f5;
+  border-top: 1px solid rgba(244, 199, 106, 0.35);
+  margin-top: 32px;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 26px 24px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px;
+}
+
+.site-footer a {
+  color: #e0a84b;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
+.footer-column h3 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #e0a84b;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.footer-column p {
+  font-size: 0.88rem;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+/* Redes sociais */
+.social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.social-links a {
+  font-size: 0.9rem;
+  position: relative;
+  padding-left: 14px;
+}
+
+.social-links a::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #e0a84b;
+}
+
+/* Mapa no footer */
+.footer-map .map-container {
+  border: 1px solid rgba(224, 168, 75, 0.5);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.footer-map iframe {
+  border: 0;
+  width: 100%;
+  height: 160px;
+}
+
+/* Linha inferior */
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: center;
+  padding: 10px 8px;
+  font-size: 0.78rem;
+  color: #b8b8b8;
+}
+
+/* Mensagem de erro de data */
+.booking-calendar small#date-error {
+  color: #fca5a5;
+  font-size: 0.85rem;
+}
+
+/* Campo visual de data do agendamento (Flatpickr) */
+.section.booking-section .booking-calendar input#date-visible,
+.section.booking-section .booking-calendar input.booking-date-input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #33343a;
+  background: #111115;
+  color: #f5f5f5;
+  font-size: 0.95rem;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.section.booking-section .booking-calendar input#date-visible::placeholder,
+.section.booking-section
+  .booking-calendar
+  input.booking-date-input::placeholder {
+  color: #666a73;
+}
+
+.section.booking-section .booking-calendar input#date-visible:focus,
+.section.booking-section .booking-calendar input.booking-date-input:focus {
+  border-color: #e3b35f;
+  box-shadow: 0 0 0 1px rgba(227, 179, 95, 0.5);
+  background: #121219;
+}
+
+/* RESPONSIVO GLOBAL */
+@media (max-width: 900px) {
+  .hero-inner,
+  .about-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-inner {
+    text-align: center;
+  }
+
+  .hero-inner .hero-image {
+    order: -1;
+  }
+
+  .container {
+    padding: 0 16px;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-inner {
+    min-height: auto;
+    gap: 24px;
+  }
+
+  .hero-text h1 {
+    font-size: 2.1rem;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    padding: 24px 16px;
+  }
+
+  .hours-wrapper {
+    flex-direction: column;
+  }
+}
+
+/* Removidos daqui:
+   - PÁGINA DE SERVIÇOS
+   - PÁGINA DE PROFISSIONAIS
+   - PÁGINA DE AGENDAMENTO
+   - PÁGINA DE CONTATO
+   (foram movidos para servicos.css, profissionais.css, agendamento.css, contatos.css)
+*/
